@@ -183,7 +183,7 @@ def fetch_cob_live():
     try:
         req = urllib.request.Request(
             "https://cob.go.ke/feed/",
-            headers={"User-Agent": "budget-sentinel/1.0 (+https://budget-sentinel.streamlit.app)"},
+            headers={"User-Agent": "budget-sentinel/1.0 (+https://hesabu.streamlit.app)"},
         )
         with urllib.request.urlopen(req, timeout=8) as r:
             xml_content = r.read()

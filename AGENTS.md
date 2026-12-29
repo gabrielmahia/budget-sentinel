@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 County budget intelligence. Data: Controller of Budget quarterly reports.
 
-**Live app:** https://budgetsentinel.streamlit.app  
+**Live app:** https://hesabu.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
